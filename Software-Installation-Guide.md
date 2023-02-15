@@ -1,6 +1,6 @@
 <b>Clone repository</b> 
 
-    gir clone git@github.com:TimurSamigulin/CoreEmotion.git
+    git clone git@github.com:TimurSamigulin/CoreEmotion.git
 
 
 <b>Download</b> the emotion detection model from [link](https://drive.google.com/drive/folders/11DcQ9zA4S78VkNVfnheHlF4_6i8iJ0Nd?usp=sharing) and add it to the app/models/emotion-detection folder
